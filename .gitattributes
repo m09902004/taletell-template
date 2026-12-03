@@ -1,0 +1,4 @@
+# Normalize all text files to LF in the index and working tree.
+# Resolves the repo-wide CRLF<->LF churn (HEAD stored LF; working tree was CRLF).
+# Git auto-detects binary files and leaves them untouched.
+* text=auto eol=lf
